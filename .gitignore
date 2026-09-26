@@ -10,3 +10,10 @@ modules/**/build/
 .env.*
 *.pem
 *.key
+
+# Секреты и дампы (аудит 2026-09-26)
+*.bak*
+*.dump
+token*.json
+credentials*
+id_*
